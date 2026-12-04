@@ -1,0 +1,23 @@
+# Datos pesados: se descargan siguiendo las instrucciones del README
+data/original/
+data/processed/
+*.zip
+
+# Credenciales (nunca subirlas)
+kaggle.json
+.env
+
+# Configuración personal de editores (cada integrante tiene la suya)
+.idea/
+.vscode/
+.venv/
+
+# Archivos temporales
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Instrucciones locales para el asistente (no se publican)
+CLAUDE.md

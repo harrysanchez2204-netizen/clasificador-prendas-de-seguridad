@@ -1,0 +1,6 @@
+# Librerías usadas hasta ahora (Colab ya trae la mayoría instaladas)
+kagglehub     # descargar la base de datos SH17 desde Kaggle
+numpy         # cálculos con arreglos de números
+pandas        # tablas (conteos por clase, listas de recortes)
+matplotlib    # gráficas
+pillow        # abrir imágenes y recortarlas
