@@ -1,6 +1,10 @@
-# Librerías usadas hasta ahora (Colab ya trae la mayoría instaladas)
-kagglehub     # descargar la base de datos SH17 desde Kaggle
-numpy         # cálculos con arreglos de números
-pandas        # tablas (conteos por clase, listas de recortes)
-matplotlib    # gráficas
-pillow        # abrir imágenes y recortarlas
+# Librerías del proyecto. Colab ya trae casi todas instaladas.
+# Entre paréntesis: versión con la que se probó en el computador local (Python 3.14).
+kagglehub      # descargar SH17 desde Kaggle            (1.0.3)
+numpy          # cálculos con arreglos de números        (2.5.5)
+pandas         # tablas: conteos, listas de recortes     (3.1.2)
+matplotlib     # gráficas y figuras                       (3.11.2)
+pillow         # abrir y recortar imágenes                (13.0.0)
+scikit-image   # características HOG y de textura        (0.26.0)
+scikit-learn   # SVM, partición de datos y métricas       (1.9.1)
+joblib         # guardar y cargar el modelo entrenado     (1.6.0)
